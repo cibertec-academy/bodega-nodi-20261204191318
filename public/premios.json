@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nombre": "Galletas", "foto": "🍪", "categoria": "Golosinas", "puntos": 40, "nuevo": true },
+  { "id": 2, "nombre": "Chocolate", "foto": "🍫", "categoria": "Golosinas", "puntos": 50, "nuevo": false },
+  { "id": 3, "nombre": "Gaseosa", "foto": "🥤", "categoria": "Bebidas", "puntos": 80, "nuevo": false },
+  { "id": 4, "nombre": "Agua", "foto": "💧", "categoria": "Bebidas", "puntos": 30, "nuevo": false },
+  { "id": 5, "nombre": "Leche", "foto": "🥛", "categoria": "Lácteos", "puntos": 120, "nuevo": false },
+  { "id": 6, "nombre": "Queso", "foto": "🧀", "categoria": "Lácteos", "puntos": 150, "nuevo": false }
+]

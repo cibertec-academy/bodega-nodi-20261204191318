@@ -1,0 +1,5 @@
+[
+  { "id": 1, "cliente": "Ana T.", "premio": "🍫 Chocolate", "estado": "Entregado" },
+  { "id": 2, "cliente": "Luis R.", "premio": "🍪 Galletas", "estado": "Pendiente" },
+  { "id": 3, "cliente": "Rosa M.", "premio": "🥤 Gaseosa", "estado": "Entregado" }
+]

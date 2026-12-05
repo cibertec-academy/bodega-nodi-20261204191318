@@ -1,0 +1,7 @@
+[
+  { "dni": "45678912", "nombre": "Ana Torres", "puntos": 130, "comprado": 130 },
+  { "dni": "41234567", "nombre": "Luis Ramos", "puntos": 60, "comprado": 100 },
+  { "dni": "70011223", "nombre": "Rosa Mendoza", "puntos": 200, "comprado": 280 },
+  { "dni": "46543210", "nombre": "Carlos Quispe", "puntos": 15, "comprado": 15 },
+  { "dni": "72345678", "nombre": "María Flores", "puntos": 0, "comprado": 40 }
+]

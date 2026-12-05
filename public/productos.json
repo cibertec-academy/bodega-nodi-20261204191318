@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "nombre": "Pan",
+    "categoria": "Panadería",
+    "precio": 0.5,
+    "stock": 120,
+    "foto": "🍞",
+    "oferta": false
+  },
+  {
+    "id": 2,
+    "nombre": "Leche",
+    "categoria": "Lácteos",
+    "precio": 4.2,
+    "stock": 30,
+    "foto": "🥛",
+    "oferta": true
+  },
+  {
+    "id": 3,
+    "nombre": "Arroz",
+    "categoria": "Abarrotes",
+    "precio": 3.8,
+    "stock": 50,
+    "foto": "🍚",
+    "oferta": false
+  },
+  {
+    "id": 4,
+    "nombre": "Azúcar",
+    "categoria": "Abarrotes",
+    "precio": 3.5,
+    "stock": 40,
+    "foto": "🧂",
+    "oferta": false
+  },
+  {
+    "id": 5,
+    "nombre": "Huevo",
+    "categoria": "Huevos",
+    "precio": 0.6,
+    "stock": 90,
+    "foto": "🥚",
+    "oferta": false
+  },
+  {
+    "id": 6,
+    "nombre": "Aceite",
+    "categoria": "Abarrotes",
+    "precio": 9.9,
+    "stock": 15,
+    "foto": "🫒",
+    "oferta": false
+  },
+  {
+    "id": 7,
+    "nombre": "Queso",
+    "categoria": "Lácteos",
+    "precio": 12.5,
+    "stock": 8,
+    "foto": "🧀",
+    "oferta": false
+  },
+  {
+    "id": 8,
+    "nombre": "Yogur",
+    "categoria": "Lácteos",
+    "precio": 5.4,
+    "stock": 20,
+    "foto": "🥤",
+    "oferta": true
+  },
+  {
+    "id": 9,
+    "nombre": "Fideos",
+    "categoria": "Abarrotes",
+    "precio": 2.9,
+    "stock": 35,
+    "foto": "🍝",
+    "oferta": false
+  },
+  {
+    "id": 10,
+    "nombre": "Atún",
+    "categoria": "Conservas",
+    "precio": 6.8,
+    "stock": 4,
+    "foto": "🐟",
+    "oferta": false
+  },
+  {
+    "id": 11,
+    "nombre": "Galletas",
+    "categoria": "Golosinas",
+    "precio": 1.2,
+    "stock": 60,
+    "foto": "🍪",
+    "oferta": true
+  },
+  {
+    "id": 12,
+    "nombre": "Chocolate",
+    "categoria": "Golosinas",
+    "precio": 3.0,
+    "stock": 3,
+    "foto": "🍫",
+    "oferta": false
+  }
+]
