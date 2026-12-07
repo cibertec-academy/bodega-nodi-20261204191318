@@ -30,8 +30,16 @@ Abre http://localhost:5173
 | 04 | 🙋 Clientes | 09 | 🚚 Proveedores |
 | 05 | 🏷️ Ofertas | 10 | 🧺 Canastas |
 
+## Cómo trabajamos con Git
+
+1. **Únete:** en el Issue fijado «Inscríbete aquí», comenta solo `/unirme` y acepta la invitación que te llega.
+2. **Crea tu rama desde `develop`:** `grupo-01`, `grupo-02`, … `grupo-10`.
+3. **Trabaja y sube solo a tu rama** (Source Control › ✓ Commit › Sync Changes en VS Code).
+4. **Pull Request:** el coordinador del grupo pide unir su rama → `develop`. Entra con la aprobación de **3 coordinadores**.
+
+Nadie sube directo a `develop` ni a `main`: GitHub lo rechaza. `main` solo la actualiza el docente.
+
 ## Reglas
 
-- Ramas: `main` (estable) · `develop` (todo junto) · `grupo-NN` (tu grupo).
 - Tu módulo debe verse bien de **día y de noche** (botón 🌙 arriba a la derecha).
 - Usa las clases del kit (`tarjeta`, `kpis`, `boton`, `campo`, `filtros`, `tabla`, `alerta`, `etiqueta`, `vacio`, `grilla`, `producto`…): no inventes otros estilos.
