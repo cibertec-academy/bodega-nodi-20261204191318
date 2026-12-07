@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Kevin",
+    "placa": "ABC-123",
+    "zona": "Norte",
+    "entregas": 8
+  },
+  {
+    "id": 2,
+    "nombre": "Diana",
+    "placa": "BCD-234",
+    "zona": "Centro",
+    "entregas": 0
+  },
+  {
+    "id": 3,
+    "nombre": "Renzo",
+    "placa": "CDE-345",
+    "zona": "Sur",
+    "entregas": 5
+  },
+  {
+    "id": 4,
+    "nombre": "Milagros",
+    "placa": "DEF-456",
+    "zona": "Norte",
+    "entregas": 12
+  },
+  {
+    "id": 5,
+    "nombre": "Óscar",
+    "placa": "EFG-567",
+    "zona": "Centro",
+    "entregas": 3
+  },
+  {
+    "id": 6,
+    "nombre": "Paola",
+    "placa": "FGH-678",
+    "zona": "Sur",
+    "entregas": 0
+  },
+  {
+    "id": 7,
+    "nombre": "Hugo",
+    "placa": "GHI-789",
+    "zona": "Norte",
+    "entregas": 6
+  },
+  {
+    "id": 8,
+    "nombre": "Sandra",
+    "placa": "HIJ-890",
+    "zona": "Centro",
+    "entregas": 9
+  }
+]

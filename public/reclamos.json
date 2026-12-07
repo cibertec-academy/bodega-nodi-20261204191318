@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "cliente": "Ana Torres",
+    "correo": "ana@mail.com",
+    "motivo": "Producto",
+    "dias": 1
+  },
+  {
+    "id": 2,
+    "cliente": "Luis Ramos",
+    "correo": "luis@mail.com",
+    "motivo": "Delivery",
+    "dias": 5
+  },
+  {
+    "id": 3,
+    "cliente": "Rosa Medina",
+    "correo": "rosa@mail.com",
+    "motivo": "Atención",
+    "dias": 2
+  },
+  {
+    "id": 4,
+    "cliente": "Jorge Paz",
+    "correo": "jorge@mail.com",
+    "motivo": "Producto",
+    "dias": 7
+  },
+  {
+    "id": 5,
+    "cliente": "Carla Vega",
+    "correo": "carla@mail.com",
+    "motivo": "Delivery",
+    "dias": 0
+  },
+  {
+    "id": 6,
+    "cliente": "Pedro Ruiz",
+    "correo": "pedro@mail.com",
+    "motivo": "Atención",
+    "dias": 4
+  },
+  {
+    "id": 7,
+    "cliente": "Lucía Soto",
+    "correo": "lucia@mail.com",
+    "motivo": "Producto",
+    "dias": 3
+  },
+  {
+    "id": 8,
+    "cliente": "Mario Díaz",
+    "correo": "mario@mail.com",
+    "motivo": "Delivery",
+    "dias": 6
+  }
+]

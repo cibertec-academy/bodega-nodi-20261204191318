@@ -103,7 +103,7 @@
     "nombre": "Chocolate",
     "categoria": "Golosinas",
     "precio": 3.0,
-    "stock": 3,
+    "stock": 0,
     "foto": "🍫",
     "oferta": false
   }

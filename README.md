@@ -17,18 +17,24 @@ Abre http://localhost:5173
 
 | Carpeta | Quién |
 |---|---|
-| `src/modulos/g00-puntos/` | ⭐ **Ejemplo del docente**, ya funciona. Guíate de él. |
+| `src/modulos/g00-productos/` | 📦 **Ejemplo del docente**, ya funciona. Guíate de él paso a paso. |
 | `src/modulos/gNN-.../` | La carpeta de **tu grupo** (solo esa). Ya trae la parte gráfica: hazla funcionar. |
 | `src/App.jsx`, `src/App.css` | Solo el docente. Si necesitas algo, avisa. |
 | `public/*.json` | Los datos. No los cambies: los usan todos. |
 
 | Grupo | Módulo | Grupo | Módulo |
 |---|---|---|---|
-| 01 | 🔎 Catálogo | 06 | 📦 Inventario |
-| 02 | 🛒 Carrito | 07 | 📒 Fiado |
-| 03 | 🛵 Delivery | 08 | 📝 Reclamos |
-| 04 | 🙋 Clientes | 09 | 🚚 Proveedores |
-| 05 | 🏷️ Ofertas | 10 | 🧺 Canastas |
+| 01 | 🙋 Clientes | 06 | 🧺 Canastas |
+| 02 | 🚚 Proveedores | 07 | 📝 Reclamos |
+| 03 | 🧾 Pedidos | 08 | 📒 Fiados |
+| 04 | 💵 Ventas | 09 | 🛵 Repartidores |
+| 05 | 🏷️ Ofertas | 10 | 👥 Empleados |
+
+Cada módulo tiene las mismas 8 tareas: cada integrante elige 2. Están al inicio del archivo `.jsx` de tu grupo.
+
+```bash
+npm test   # corre las pruebas de Vitest
+```
 
 ## Cómo trabajamos con Git
 

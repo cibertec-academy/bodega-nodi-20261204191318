@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Rosa Díaz",
+    "correo": "rosa@bodega.pe",
+    "turno": "Mañana",
+    "sueldo": 1800
+  },
+  {
+    "id": 2,
+    "nombre": "Kevin Paz",
+    "correo": "kevin@bodega.pe",
+    "turno": "Mañana",
+    "sueldo": 1130
+  },
+  {
+    "id": 3,
+    "nombre": "Diana Ruiz",
+    "correo": "diana@bodega.pe",
+    "turno": "Tarde",
+    "sueldo": 1200
+  },
+  {
+    "id": 4,
+    "nombre": "Renzo Soto",
+    "correo": "renzo@bodega.pe",
+    "turno": "Tarde",
+    "sueldo": 1500
+  },
+  {
+    "id": 5,
+    "nombre": "Paola Vega",
+    "correo": "paola@bodega.pe",
+    "turno": "Noche",
+    "sueldo": 1250
+  },
+  {
+    "id": 6,
+    "nombre": "Hugo Ramos",
+    "correo": "hugo@bodega.pe",
+    "turno": "Noche",
+    "sueldo": 1130
+  },
+  {
+    "id": 7,
+    "nombre": "Sandra León",
+    "correo": "sandra@bodega.pe",
+    "turno": "Mañana",
+    "sueldo": 1300
+  },
+  {
+    "id": 8,
+    "nombre": "Óscar Mena",
+    "correo": "oscar@bodega.pe",
+    "turno": "Tarde",
+    "sueldo": 1600
+  }
+]

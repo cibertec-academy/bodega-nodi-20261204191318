@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "cliente": "Ana Torres",
+    "dni": "45678912",
+    "plazo": "Semanal",
+    "saldo": 35
+  },
+  {
+    "id": 2,
+    "cliente": "Luis Ramos",
+    "dni": "41234567",
+    "plazo": "Mensual",
+    "saldo": 120
+  },
+  {
+    "id": 3,
+    "cliente": "Rosa Medina",
+    "dni": "40112233",
+    "plazo": "Quincenal",
+    "saldo": 64.5
+  },
+  {
+    "id": 4,
+    "cliente": "Jorge Paz",
+    "dni": "47895612",
+    "plazo": "Semanal",
+    "saldo": 18
+  },
+  {
+    "id": 5,
+    "cliente": "Carla Vega",
+    "dni": "43216549",
+    "plazo": "Mensual",
+    "saldo": 150
+  },
+  {
+    "id": 6,
+    "cliente": "Pedro Ruiz",
+    "dni": "46549873",
+    "plazo": "Quincenal",
+    "saldo": 42
+  },
+  {
+    "id": 7,
+    "cliente": "Lucía Soto",
+    "dni": "42583691",
+    "plazo": "Semanal",
+    "saldo": 9.9
+  },
+  {
+    "id": 8,
+    "cliente": "Mario Díaz",
+    "dni": "48521479",
+    "plazo": "Mensual",
+    "saldo": 105
+  }
+]

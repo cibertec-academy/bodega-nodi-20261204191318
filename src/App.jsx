@@ -1,49 +1,49 @@
 import { useEffect, useState } from "react";
 import "./App.css";
-import PuntosNodi from "./modulos/g00-puntos/PuntosNodi.jsx";
-import Catalogo from "./modulos/g01-catalogo/Catalogo.jsx";
-import Carrito from "./modulos/g02-carrito/Carrito.jsx";
-import Delivery from "./modulos/g03-delivery/Delivery.jsx";
-import Clientes from "./modulos/g04-clientes/Clientes.jsx";
+import Productos from "./modulos/g00-productos/Productos.jsx";
+import Clientes from "./modulos/g01-clientes/Clientes.jsx";
+import Proveedores from "./modulos/g02-proveedores/Proveedores.jsx";
+import Pedidos from "./modulos/g03-pedidos/Pedidos.jsx";
+import Ventas from "./modulos/g04-ventas/Ventas.jsx";
 import Ofertas from "./modulos/g05-ofertas/Ofertas.jsx";
-import Inventario from "./modulos/g06-inventario/Inventario.jsx";
-import Fiado from "./modulos/g07-fiado/Fiado.jsx";
-import Reclamos from "./modulos/g08-reclamos/Reclamos.jsx";
-import Proveedores from "./modulos/g09-proveedores/Proveedores.jsx";
-import Canastas from "./modulos/g10-canastas/Canastas.jsx";
+import Canastas from "./modulos/g06-canastas/Canastas.jsx";
+import Reclamos from "./modulos/g07-reclamos/Reclamos.jsx";
+import Fiados from "./modulos/g08-fiados/Fiados.jsx";
+import Repartidores from "./modulos/g09-repartidores/Repartidores.jsx";
+import Empleados from "./modulos/g10-empleados/Empleados.jsx";
 
 // El menú de la bodega: el ejemplo y un módulo por grupo.
 // Este archivo lo cambia solo el docente. Cada grupo trabaja en src/modulos/gNN-.../
 const MENU = [
-  { seccion: "Ejemplo", modulos: [{ id: "g00", nombre: "Puntos Nodi", icono: "⭐", componente: PuntosNodi }] },
+  {
+    seccion: "Ejemplo",
+    modulos: [
+      { id: "g00", nombre: "Productos", icono: "📦", componente: Productos },
+    ],
+  },
   {
     seccion: "Tienda",
     modulos: [
-      { id: "g01", nombre: "Catálogo", icono: "🔎", componente: Catalogo },
-      { id: "g02", nombre: "Carrito", icono: "🛒", componente: Carrito },
+      { id: "g01", nombre: "Clientes", icono: "🙋", componente: Clientes },
       { id: "g05", nombre: "Ofertas", icono: "🏷️", componente: Ofertas },
-      { id: "g10", nombre: "Canastas", icono: "🧺", componente: Canastas },
+      { id: "g06", nombre: "Canastas", icono: "🧺", componente: Canastas },
+      { id: "g04", nombre: "Ventas", icono: "💵", componente: Ventas },
     ],
   },
   {
-    seccion: "Pedidos",
+    seccion: "Atención",
     modulos: [
-      { id: "g03", nombre: "Delivery", icono: "🛵", componente: Delivery },
-      { id: "g08", nombre: "Reclamos", icono: "📝", componente: Reclamos },
+      { id: "g03", nombre: "Pedidos", icono: "🧾", componente: Pedidos },
+      { id: "g07", nombre: "Reclamos", icono: "📝", componente: Reclamos },
+      { id: "g09", nombre: "Repartidores", icono: "🛵", componente: Repartidores },
     ],
   },
   {
-    seccion: "Clientes",
+    seccion: "Negocio",
     modulos: [
-      { id: "g04", nombre: "Clientes", icono: "🙋", componente: Clientes },
-      { id: "g07", nombre: "Fiado", icono: "📒", componente: Fiado },
-    ],
-  },
-  {
-    seccion: "Almacén",
-    modulos: [
-      { id: "g06", nombre: "Inventario", icono: "📦", componente: Inventario },
-      { id: "g09", nombre: "Proveedores", icono: "🚚", componente: Proveedores },
+      { id: "g02", nombre: "Proveedores", icono: "🚚", componente: Proveedores },
+      { id: "g08", nombre: "Fiados", icono: "📒", componente: Fiados },
+      { id: "g10", nombre: "Empleados", icono: "👥", componente: Empleados },
     ],
   },
 ];

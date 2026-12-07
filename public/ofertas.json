@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Leche",
+    "tipo": "Descuento",
+    "descuento": 10,
+    "dias": 5,
+    "foto": "🥛"
+  },
+  {
+    "id": 2,
+    "nombre": "Galletas",
+    "tipo": "2x1",
+    "descuento": 50,
+    "dias": 2,
+    "foto": "🍪"
+  },
+  {
+    "id": 3,
+    "nombre": "Arroz",
+    "tipo": "Combo",
+    "descuento": 15,
+    "dias": 7,
+    "foto": "🍚"
+  },
+  {
+    "id": 4,
+    "nombre": "Yogur",
+    "tipo": "Descuento",
+    "descuento": 20,
+    "dias": 1,
+    "foto": "🥤"
+  },
+  {
+    "id": 5,
+    "nombre": "Gaseosa",
+    "tipo": "2x1",
+    "descuento": 50,
+    "dias": 3,
+    "foto": "🥤"
+  },
+  {
+    "id": 6,
+    "nombre": "Pan",
+    "tipo": "Combo",
+    "descuento": 10,
+    "dias": 2,
+    "foto": "🍞"
+  },
+  {
+    "id": 7,
+    "nombre": "Queso",
+    "tipo": "Descuento",
+    "descuento": 25,
+    "dias": 6,
+    "foto": "🧀"
+  },
+  {
+    "id": 8,
+    "nombre": "Atún",
+    "tipo": "Combo",
+    "descuento": 15,
+    "dias": 4,
+    "foto": "🐟"
+  }
+]

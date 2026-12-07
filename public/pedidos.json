@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "cliente": "Ana Torres",
+    "celular": "987654321",
+    "estado": "Pendiente",
+    "monto": 45.5
+  },
+  {
+    "id": 2,
+    "cliente": "Luis Ramos",
+    "celular": "912345678",
+    "estado": "En camino",
+    "monto": 62
+  },
+  {
+    "id": 3,
+    "cliente": "Rosa Medina",
+    "celular": "998877665",
+    "estado": "Entregado",
+    "monto": 18.9
+  },
+  {
+    "id": 4,
+    "cliente": "Jorge Paz",
+    "celular": "955443322",
+    "estado": "Pendiente",
+    "monto": 80
+  },
+  {
+    "id": 5,
+    "cliente": "Carla Vega",
+    "celular": "944332211",
+    "estado": "Entregado",
+    "monto": 33
+  },
+  {
+    "id": 6,
+    "cliente": "Pedro Ruiz",
+    "celular": "966554433",
+    "estado": "En camino",
+    "monto": 27.5
+  },
+  {
+    "id": 7,
+    "cliente": "Lucía Soto",
+    "celular": "977665544",
+    "estado": "Pendiente",
+    "monto": 51
+  },
+  {
+    "id": 8,
+    "cliente": "Mario Díaz",
+    "celular": "933221100",
+    "estado": "Entregado",
+    "monto": 12
+  }
+]

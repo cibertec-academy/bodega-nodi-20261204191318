@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Desayuno",
+    "codigo": "CN-001",
+    "tamano": "Chica",
+    "precio": 15,
+    "stock": 6
+  },
+  {
+    "id": 2,
+    "nombre": "Familiar",
+    "codigo": "CN-002",
+    "tamano": "Grande",
+    "precio": 45,
+    "stock": 3
+  },
+  {
+    "id": 3,
+    "nombre": "Lonchera",
+    "codigo": "CN-003",
+    "tamano": "Chica",
+    "precio": 9.5,
+    "stock": 0
+  },
+  {
+    "id": 4,
+    "nombre": "Parrilla",
+    "codigo": "CN-004",
+    "tamano": "Grande",
+    "precio": 60,
+    "stock": 2
+  },
+  {
+    "id": 5,
+    "nombre": "Dulce",
+    "codigo": "CN-005",
+    "tamano": "Mediana",
+    "precio": 18,
+    "stock": 0
+  },
+  {
+    "id": 6,
+    "nombre": "Saludable",
+    "codigo": "CN-006",
+    "tamano": "Mediana",
+    "precio": 25,
+    "stock": 4
+  },
+  {
+    "id": 7,
+    "nombre": "Fiesta",
+    "codigo": "CN-007",
+    "tamano": "Grande",
+    "precio": 52,
+    "stock": 1
+  },
+  {
+    "id": 8,
+    "nombre": "Básica",
+    "codigo": "CN-008",
+    "tamano": "Mediana",
+    "precio": 20,
+    "stock": 8
+  }
+]

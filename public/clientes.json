@@ -1,7 +1,58 @@
 [
-  { "dni": "45678912", "nombre": "Ana Torres", "puntos": 130, "comprado": 130 },
-  { "dni": "41234567", "nombre": "Luis Ramos", "puntos": 60, "comprado": 100 },
-  { "dni": "70011223", "nombre": "Rosa Mendoza", "puntos": 200, "comprado": 280 },
-  { "dni": "46543210", "nombre": "Carlos Quispe", "puntos": 15, "comprado": 15 },
-  { "dni": "72345678", "nombre": "María Flores", "puntos": 0, "comprado": 40 }
+  {
+    "id": 1,
+    "nombre": "Ana Torres",
+    "dni": "45678912",
+    "distrito": "Surco",
+    "compras": 130
+  },
+  {
+    "id": 2,
+    "nombre": "Luis Ramos",
+    "dni": "41234567",
+    "distrito": "Lince",
+    "compras": 60
+  },
+  {
+    "id": 3,
+    "nombre": "Rosa Medina",
+    "dni": "40112233",
+    "distrito": "Miraflores",
+    "compras": 210
+  },
+  {
+    "id": 4,
+    "nombre": "Jorge Paz",
+    "dni": "47895612",
+    "distrito": "Surco",
+    "compras": 0
+  },
+  {
+    "id": 5,
+    "nombre": "Carla Vega",
+    "dni": "43216549",
+    "distrito": "Lince",
+    "compras": 95
+  },
+  {
+    "id": 6,
+    "nombre": "Pedro Ruiz",
+    "dni": "46549873",
+    "distrito": "Miraflores",
+    "compras": 0
+  },
+  {
+    "id": 7,
+    "nombre": "Lucía Soto",
+    "dni": "42583691",
+    "distrito": "Surco",
+    "compras": 75
+  },
+  {
+    "id": 8,
+    "nombre": "Mario Díaz",
+    "dni": "48521479",
+    "distrito": "Lince",
+    "compras": 150
+  }
 ]

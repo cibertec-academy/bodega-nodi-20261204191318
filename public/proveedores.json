@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nombre": "Aguas Lima",
+    "ruc": "20512345678",
+    "rubro": "Bebidas",
+    "deuda": 350
+  },
+  {
+    "id": 2,
+    "nombre": "Lácteos del Sur",
+    "ruc": "20498765432",
+    "rubro": "Lácteos",
+    "deuda": 0
+  },
+  {
+    "id": 3,
+    "nombre": "Molinos Perú",
+    "ruc": "20456789123",
+    "rubro": "Abarrotes",
+    "deuda": 120
+  },
+  {
+    "id": 4,
+    "nombre": "Limpio Total",
+    "ruc": "20567891234",
+    "rubro": "Limpieza",
+    "deuda": 0
+  },
+  {
+    "id": 5,
+    "nombre": "Gaseosas Andinas",
+    "ruc": "20601234567",
+    "rubro": "Bebidas",
+    "deuda": 80
+  },
+  {
+    "id": 6,
+    "nombre": "Granja Feliz",
+    "ruc": "20434567891",
+    "rubro": "Lácteos",
+    "deuda": 210
+  },
+  {
+    "id": 7,
+    "nombre": "Arrocera Norte",
+    "ruc": "20345678912",
+    "rubro": "Abarrotes",
+    "deuda": 0
+  },
+  {
+    "id": 8,
+    "nombre": "Brillo Casa",
+    "ruc": "20587654321",
+    "rubro": "Limpieza",
+    "deuda": 45
+  }
+]
