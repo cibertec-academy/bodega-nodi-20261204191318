@@ -5,7 +5,7 @@
 // Esto es SOLO la parte gráfica: los datos están escritos a mano.
 // Hazla funcionar igual que el ejemplo src/modulos/g00-productos/ (mismos pasos, tus datos).
 // 8 tareas: cada integrante elige 2.
-//   1. <FilaVenta cliente hora pago monto /> y la etiqueta «Venta grande» con && (monto >= 50).
+//   1. <TarjetaVenta cliente hora pago monto /> y la etiqueta «Venta grande» con && (monto >= 50).
 //   2. useEffect + fetch("/ventas.json") y la lista con map + key.
 //   3. Botones de pago con onClick + useState + filter.
 //   4. Buscador por cliente con onChange, junto con los botones.
@@ -17,39 +17,21 @@
 function Ventas() {
   return (
     <>
-      <div className="columnas" style={{ gridTemplateColumns: "1fr 2.2fr" }}>
-        <div style={{ display: "flex", flexDirection: "column", gap: "14px" }}>
-          <div className="kpis" style={{ gridTemplateColumns: "1fr" }}>
-            <div className="kpi">
-              <b>8</b>
-              <span>Ventas</span>
-            </div>
-            <div className="kpi">
-              <b>S/ 304.10</b>
-              <span>Total vendido</span>
-            </div>
-            <div className="kpi">
-              <b>3</b>
-              <span>Ventas grandes</span>
-            </div>
-          </div>
-          <div className="tarjeta form">
-            <h3>Nueva venta</h3>
-            <div className="campo">
-              <label>Cliente</label>
-              <input className="in" />
-            </div>
-            <div className="campo">
-              <label>Hora</label>
-              <input className="in" placeholder="09:30" />
-            </div>
-            <div className="campo">
-              <label>Monto (S/)</label>
-              <input className="in" />
-            </div>
-            <button type="button" className="boton">Agregar</button>
-          </div>
+      <div className="kpis">
+        <div className="kpi">
+          <b>8</b>
+          <span>Ventas</span>
         </div>
+        <div className="kpi">
+          <b>S/ 304.10</b>
+          <span>Total vendido</span>
+        </div>
+        <div className="kpi">
+          <b>3</b>
+          <span>Ventas grandes</span>
+        </div>
+      </div>
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
         <div className="tarjeta">
           <div className="campo">
             <label>Buscar</label>
@@ -62,42 +44,49 @@ function Ventas() {
             <button type="button" className="filtro">Tarjeta</button>
           </div>
           <b>8 ventas</b>
-          <table className="tabla">
-            <thead>
-              <tr>
-                <th>Cliente</th>
-                <th>Hora</th>
-                <th>Pago</th>
-                <th className="num">Monto</th>
-                <th>Estado</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Ana Torres</td>
-                <td>08:15</td>
-                <td>Yape</td>
-                <td className="num">S/ 23.50</td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>Luis Ramos</td>
-                <td>09:02</td>
-                <td>Efectivo</td>
-                <td className="num">S/ 8.20</td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>Rosa Medina</td>
-                <td>10:40</td>
-                <td>Tarjeta</td>
-                <td className="num">S/ 64.00</td>
-                <td>
-                  <span className="etiqueta aviso">Venta grande</span>
-                </td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">💵</span>
+              <b>Ana Torres</b>
+              <small>Yape · 08:15</small>
+              <span className="precio">S/ 23.50</span>
+            </div>
+            <div className="producto">
+              <span className="foto">💵</span>
+              <b>Luis Ramos</b>
+              <small>Efectivo · 09:02</small>
+              <span className="precio">S/ 8.20</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Venta grande</span>
+              <span className="foto">💵</span>
+              <b>Rosa Medina</b>
+              <small>Tarjeta · 10:40</small>
+              <span className="precio">S/ 64.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">💵</span>
+              <b>Jorge Paz</b>
+              <small>Yape · 11:25</small>
+              <span className="precio">S/ 12.00</span>
+            </div>
+          </div>
+        </div>
+        <div className="tarjeta form">
+          <h3>Nueva venta</h3>
+          <div className="campo">
+            <label>Cliente</label>
+            <input className="in" />
+          </div>
+          <div className="campo">
+            <label>Hora</label>
+            <input className="in" placeholder="09:30" />
+          </div>
+          <div className="campo">
+            <label>Monto (S/)</label>
+            <input className="in" />
+          </div>
+          <button type="button" className="boton">Agregar</button>
         </div>
       </div>
     </>

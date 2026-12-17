@@ -17,20 +17,6 @@
 function Repartidores() {
   return (
     <>
-      <div className="tarjeta">
-        <div className="fila">
-          <div className="campo">
-            <label>Buscar</label>
-            <input className="in" placeholder="Escribe un nombre…" />
-          </div>
-        </div>
-        <div className="filtros">
-          <button type="button" className="filtro activo">Todos</button>
-          <button type="button" className="filtro">Norte</button>
-          <button type="button" className="filtro">Centro</button>
-          <button type="button" className="filtro">Sur</button>
-        </div>
-      </div>
       <div className="kpis">
         <div className="kpi">
           <b>8</b>
@@ -45,37 +31,49 @@ function Repartidores() {
           <span>Libres</span>
         </div>
       </div>
-      <b>8 repartidores</b>
-      <div className="grilla">
-        <div className="producto">
-          <span className="foto">🛵</span>
-          <b>Kevin</b>
-          <small>Norte · ABC-123</small>
-          <span className="precio">8 entregas</span>
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
+        <div className="tarjeta">
+          <div className="campo">
+            <label>Buscar</label>
+            <input className="in" placeholder="Escribe un nombre…" />
+          </div>
+          <div className="filtros">
+            <button type="button" className="filtro activo">Todos</button>
+            <button type="button" className="filtro">Norte</button>
+            <button type="button" className="filtro">Centro</button>
+            <button type="button" className="filtro">Sur</button>
+          </div>
+          <b>8 repartidores</b>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">🛵</span>
+              <b>Kevin</b>
+              <small>Norte · ABC-123</small>
+              <span className="precio">8 entregas</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Libre</span>
+              <span className="foto">🛵</span>
+              <b>Diana</b>
+              <small>Centro · BCD-234</small>
+              <span className="precio">0 entregas</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🛵</span>
+              <b>Renzo</b>
+              <small>Sur · CDE-345</small>
+              <span className="precio">5 entregas</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🛵</span>
+              <b>Milagros</b>
+              <small>Norte · DEF-456</small>
+              <span className="precio">12 entregas</span>
+            </div>
+          </div>
         </div>
-        <div className="producto">
-          <span className="estrella">Libre</span>
-          <span className="foto">🛵</span>
-          <b>Diana</b>
-          <small>Centro · BCD-234</small>
-          <span className="precio">0 entregas</span>
-        </div>
-        <div className="producto">
-          <span className="foto">🛵</span>
-          <b>Renzo</b>
-          <small>Sur · CDE-345</small>
-          <span className="precio">5 entregas</span>
-        </div>
-        <div className="producto">
-          <span className="foto">🛵</span>
-          <b>Milagros</b>
-          <small>Norte · DEF-456</small>
-          <span className="precio">12 entregas</span>
-        </div>
-      </div>
-      <div className="tarjeta">
-        <h3>Nuevo repartidor</h3>
-        <div className="fila">
+        <div className="tarjeta form">
+          <h3>Nuevo repartidor</h3>
           <div className="campo">
             <label>Nombre</label>
             <input className="in" />

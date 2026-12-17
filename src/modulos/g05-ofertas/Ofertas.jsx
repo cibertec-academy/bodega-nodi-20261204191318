@@ -17,20 +17,6 @@
 function Ofertas() {
   return (
     <>
-      <div className="tarjeta">
-        <div className="fila">
-          <div className="campo">
-            <label>Buscar</label>
-            <input className="in" placeholder="Escribe un producto…" />
-          </div>
-        </div>
-        <div className="filtros">
-          <button type="button" className="filtro activo">Todos</button>
-          <button type="button" className="filtro">Descuento</button>
-          <button type="button" className="filtro">2x1</button>
-          <button type="button" className="filtro">Combo</button>
-        </div>
-      </div>
       <div className="kpis">
         <div className="kpi">
           <b>8</b>
@@ -45,38 +31,50 @@ function Ofertas() {
           <span>Por vencer</span>
         </div>
       </div>
-      <b>8 ofertas</b>
-      <div className="grilla">
-        <div className="producto">
-          <span className="foto">🥛</span>
-          <b>Leche</b>
-          <small>Descuento · quedan 5 días</small>
-          <span className="precio">10 %</span>
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
+        <div className="tarjeta">
+          <div className="campo">
+            <label>Buscar</label>
+            <input className="in" placeholder="Escribe un producto…" />
+          </div>
+          <div className="filtros">
+            <button type="button" className="filtro activo">Todos</button>
+            <button type="button" className="filtro">Descuento</button>
+            <button type="button" className="filtro">2x1</button>
+            <button type="button" className="filtro">Combo</button>
+          </div>
+          <b>8 ofertas</b>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">🥛</span>
+              <b>Leche</b>
+              <small>Descuento · quedan 5 días</small>
+              <span className="precio">10 %</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Por vencer</span>
+              <span className="foto">🍪</span>
+              <b>Galletas</b>
+              <small>2x1 · quedan 2 días</small>
+              <span className="precio">50 %</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🍚</span>
+              <b>Arroz</b>
+              <small>Combo · quedan 7 días</small>
+              <span className="precio">15 %</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Por vencer</span>
+              <span className="foto">🥤</span>
+              <b>Yogur</b>
+              <small>Descuento · quedan 1 días</small>
+              <span className="precio">20 %</span>
+            </div>
+          </div>
         </div>
-        <div className="producto">
-          <span className="estrella">Por vencer</span>
-          <span className="foto">🍪</span>
-          <b>Galletas</b>
-          <small>2x1 · quedan 2 días</small>
-          <span className="precio">50 %</span>
-        </div>
-        <div className="producto">
-          <span className="foto">🍚</span>
-          <b>Arroz</b>
-          <small>Combo · quedan 7 días</small>
-          <span className="precio">15 %</span>
-        </div>
-        <div className="producto">
-          <span className="estrella">Por vencer</span>
-          <span className="foto">🥤</span>
-          <b>Yogur</b>
-          <small>Descuento · quedan 1 días</small>
-          <span className="precio">20 %</span>
-        </div>
-      </div>
-      <div className="tarjeta">
-        <h3>Nueva oferta</h3>
-        <div className="fila">
+        <div className="tarjeta form">
+          <h3>Nueva oferta</h3>
           <div className="campo">
             <label>Producto</label>
             <input className="in" />

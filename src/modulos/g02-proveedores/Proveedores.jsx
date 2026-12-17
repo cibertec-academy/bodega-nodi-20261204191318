@@ -31,23 +31,7 @@ function Proveedores() {
           <span>Con deuda</span>
         </div>
       </div>
-      <div className="columnas" style={{ gridTemplateColumns: "1fr 2fr" }}>
-        <div className="tarjeta form">
-          <h3>Nuevo proveedor</h3>
-          <div className="campo">
-            <label>Nombre</label>
-            <input className="in" />
-          </div>
-          <div className="campo">
-            <label>RUC</label>
-            <input className="in" />
-          </div>
-          <div className="campo">
-            <label>Deuda (S/)</label>
-            <input className="in" />
-          </div>
-          <button type="button" className="boton">Agregar</button>
-        </div>
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
         <div className="tarjeta">
           <div className="campo">
             <label>Buscar</label>
@@ -89,6 +73,22 @@ function Proveedores() {
               <span className="precio">S/ 0.00</span>
             </div>
           </div>
+        </div>
+        <div className="tarjeta form">
+          <h3>Nuevo proveedor</h3>
+          <div className="campo">
+            <label>Nombre</label>
+            <input className="in" />
+          </div>
+          <div className="campo">
+            <label>RUC</label>
+            <input className="in" />
+          </div>
+          <div className="campo">
+            <label>Deuda (S/)</label>
+            <input className="in" />
+          </div>
+          <button type="button" className="boton">Agregar</button>
         </div>
       </div>
     </>

@@ -31,9 +31,49 @@ function Canastas() {
           <span>Sin stock</span>
         </div>
       </div>
-      <div className="tarjeta">
-        <h3>Nueva canasta</h3>
-        <div className="fila">
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
+        <div className="tarjeta">
+          <div className="campo">
+            <label>Buscar</label>
+            <input className="in" placeholder="Escribe un nombre…" />
+          </div>
+          <div className="filtros">
+            <button type="button" className="filtro activo">Todos</button>
+            <button type="button" className="filtro">Chica</button>
+            <button type="button" className="filtro">Mediana</button>
+            <button type="button" className="filtro">Grande</button>
+          </div>
+          <b>8 canastas</b>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">🧺</span>
+              <b>Desayuno</b>
+              <small>CN-001 · Chica · 6 und.</small>
+              <span className="precio">S/ 15.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🧺</span>
+              <b>Familiar</b>
+              <small>CN-002 · Grande · 3 und.</small>
+              <span className="precio">S/ 45.00</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Sin stock</span>
+              <span className="foto">🧺</span>
+              <b>Lonchera</b>
+              <small>CN-003 · Chica · 0 und.</small>
+              <span className="precio">S/ 9.50</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🧺</span>
+              <b>Parrilla</b>
+              <small>CN-004 · Grande · 2 und.</small>
+              <span className="precio">S/ 60.00</span>
+            </div>
+          </div>
+        </div>
+        <div className="tarjeta form">
+          <h3>Nueva canasta</h3>
           <div className="campo">
             <label>Nombre</label>
             <input className="in" />
@@ -47,46 +87,6 @@ function Canastas() {
             <input className="in" />
           </div>
           <button type="button" className="boton">Agregar</button>
-        </div>
-      </div>
-      <div className="tarjeta">
-        <div className="campo">
-          <label>Buscar</label>
-          <input className="in" placeholder="Escribe un nombre…" />
-        </div>
-        <div className="filtros">
-          <button type="button" className="filtro activo">Todos</button>
-          <button type="button" className="filtro">Chica</button>
-          <button type="button" className="filtro">Mediana</button>
-          <button type="button" className="filtro">Grande</button>
-        </div>
-        <b>8 canastas</b>
-        <div className="grilla">
-          <div className="producto">
-            <span className="foto">🧺</span>
-            <b>Desayuno</b>
-            <small>CN-001 · Chica · 6 und.</small>
-            <span className="precio">S/ 15.00</span>
-          </div>
-          <div className="producto">
-            <span className="foto">🧺</span>
-            <b>Familiar</b>
-            <small>CN-002 · Grande · 3 und.</small>
-            <span className="precio">S/ 45.00</span>
-          </div>
-          <div className="producto">
-            <span className="estrella">Sin stock</span>
-            <span className="foto">🧺</span>
-            <b>Lonchera</b>
-            <small>CN-003 · Chica · 0 und.</small>
-            <span className="precio">S/ 9.50</span>
-          </div>
-          <div className="producto">
-            <span className="foto">🧺</span>
-            <b>Parrilla</b>
-            <small>CN-004 · Grande · 2 und.</small>
-            <span className="precio">S/ 60.00</span>
-          </div>
         </div>
       </div>
     </>

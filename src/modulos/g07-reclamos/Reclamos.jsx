@@ -5,7 +5,7 @@
 // Esto es SOLO la parte gráfica: los datos están escritos a mano.
 // Hazla funcionar igual que el ejemplo src/modulos/g00-productos/ (mismos pasos, tus datos).
 // 8 tareas: cada integrante elige 2.
-//   1. <FilaReclamo cliente correo motivo dias /> y la etiqueta «Urgente» con && (dias > 3).
+//   1. <TarjetaReclamo cliente correo motivo dias /> y la etiqueta «Urgente» con && (dias > 3).
 //   2. useEffect + fetch("/reclamos.json") y la lista con map + key.
 //   3. Botones de motivo con onClick + useState + filter.
 //   4. Buscador por cliente con onChange, junto con los botones.
@@ -44,42 +44,34 @@ function Reclamos() {
             <button type="button" className="filtro">Delivery</button>
           </div>
           <b>8 reclamos</b>
-          <table className="tabla">
-            <thead>
-              <tr>
-                <th>Cliente</th>
-                <th>Correo</th>
-                <th>Motivo</th>
-                <th className="num">Días abierto</th>
-                <th>Estado</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Ana Torres</td>
-                <td>ana@mail.com</td>
-                <td>Producto</td>
-                <td className="num">1 días</td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>Luis Ramos</td>
-                <td>luis@mail.com</td>
-                <td>Delivery</td>
-                <td className="num">5 días</td>
-                <td>
-                  <span className="etiqueta aviso">Urgente</span>
-                </td>
-              </tr>
-              <tr>
-                <td>Rosa Medina</td>
-                <td>rosa@mail.com</td>
-                <td>Atención</td>
-                <td className="num">2 días</td>
-                <td></td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">📝</span>
+              <b>Ana Torres</b>
+              <small>Producto · ana@mail.com</small>
+              <span className="precio">1 días</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Urgente</span>
+              <span className="foto">📝</span>
+              <b>Luis Ramos</b>
+              <small>Delivery · luis@mail.com</small>
+              <span className="precio">5 días</span>
+            </div>
+            <div className="producto">
+              <span className="foto">📝</span>
+              <b>Rosa Medina</b>
+              <small>Atención · rosa@mail.com</small>
+              <span className="precio">2 días</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Urgente</span>
+              <span className="foto">📝</span>
+              <b>Jorge Paz</b>
+              <small>Producto · jorge@mail.com</small>
+              <span className="precio">7 días</span>
+            </div>
+          </div>
         </div>
         <div className="tarjeta form">
           <h3>Nuevo reclamo</h3>

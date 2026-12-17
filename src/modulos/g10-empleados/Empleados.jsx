@@ -5,7 +5,7 @@
 // Esto es SOLO la parte gráfica: los datos están escritos a mano.
 // Hazla funcionar igual que el ejemplo src/modulos/g00-productos/ (mismos pasos, tus datos).
 // 8 tareas: cada integrante elige 2.
-//   1. <FilaEmpleado nombre correo turno sueldo /> y la etiqueta «Encargado» con && (sueldo >= 1500).
+//   1. <TarjetaEmpleado nombre correo turno sueldo /> y la etiqueta «Encargado» con && (sueldo >= 1500).
 //   2. useEffect + fetch("/empleados.json") y la lista con map + key.
 //   3. Botones de turno con onClick + useState + filter.
 //   4. Buscador por nombre con onChange, junto con los botones.
@@ -31,9 +31,50 @@ function Empleados() {
           <span>Encargados</span>
         </div>
       </div>
-      <div className="tarjeta">
-        <h3>Nuevo empleado</h3>
-        <div className="fila">
+      <div className="columnas" style={{ gridTemplateColumns: "2fr 1fr" }}>
+        <div className="tarjeta">
+          <div className="campo">
+            <label>Buscar</label>
+            <input className="in" placeholder="Escribe un nombre…" />
+          </div>
+          <div className="filtros">
+            <button type="button" className="filtro activo">Todos</button>
+            <button type="button" className="filtro">Mañana</button>
+            <button type="button" className="filtro">Tarde</button>
+            <button type="button" className="filtro">Noche</button>
+          </div>
+          <b>8 empleados</b>
+          <div className="grilla">
+            <div className="producto">
+              <span className="estrella">Encargado</span>
+              <span className="foto">👥</span>
+              <b>Rosa Díaz</b>
+              <small>Mañana · rosa@bodega.pe</small>
+              <span className="precio">S/ 1800.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">👥</span>
+              <b>Kevin Paz</b>
+              <small>Mañana · kevin@bodega.pe</small>
+              <span className="precio">S/ 1130.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">👥</span>
+              <b>Diana Ruiz</b>
+              <small>Tarde · diana@bodega.pe</small>
+              <span className="precio">S/ 1200.00</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Encargado</span>
+              <span className="foto">👥</span>
+              <b>Renzo Soto</b>
+              <small>Tarde · renzo@bodega.pe</small>
+              <span className="precio">S/ 1500.00</span>
+            </div>
+          </div>
+        </div>
+        <div className="tarjeta form">
+          <h3>Nuevo empleado</h3>
           <div className="campo">
             <label>Nombre</label>
             <input className="in" />
@@ -48,55 +89,6 @@ function Empleados() {
           </div>
           <button type="button" className="boton">Agregar</button>
         </div>
-      </div>
-      <div className="tarjeta">
-        <div className="campo">
-          <label>Buscar</label>
-          <input className="in" placeholder="Escribe un nombre…" />
-        </div>
-        <div className="filtros">
-          <button type="button" className="filtro activo">Todos</button>
-          <button type="button" className="filtro">Mañana</button>
-          <button type="button" className="filtro">Tarde</button>
-          <button type="button" className="filtro">Noche</button>
-        </div>
-        <b>8 empleados</b>
-        <table className="tabla">
-          <thead>
-            <tr>
-              <th>Nombre</th>
-              <th>Correo</th>
-              <th>Turno</th>
-              <th className="num">Sueldo</th>
-              <th>Estado</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>Rosa Díaz</td>
-              <td>rosa@bodega.pe</td>
-              <td>Mañana</td>
-              <td className="num">S/ 1800.00</td>
-              <td>
-                <span className="etiqueta aviso">Encargado</span>
-              </td>
-            </tr>
-            <tr>
-              <td>Kevin Paz</td>
-              <td>kevin@bodega.pe</td>
-              <td>Mañana</td>
-              <td className="num">S/ 1130.00</td>
-              <td></td>
-            </tr>
-            <tr>
-              <td>Diana Ruiz</td>
-              <td>diana@bodega.pe</td>
-              <td>Tarde</td>
-              <td className="num">S/ 1200.00</td>
-              <td></td>
-            </tr>
-          </tbody>
-        </table>
       </div>
     </>
   );

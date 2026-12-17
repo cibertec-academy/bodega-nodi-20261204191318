@@ -5,7 +5,7 @@
 // Esto es SOLO la parte gráfica: los datos están escritos a mano.
 // Hazla funcionar igual que el ejemplo src/modulos/g00-productos/ (mismos pasos, tus datos).
 // 8 tareas: cada integrante elige 2.
-//   1. <FilaCliente nombre dni distrito compras /> y la etiqueta «Nuevo» con && (compras === 0).
+//   1. <TarjetaCliente nombre dni distrito compras /> y la etiqueta «Nuevo» con && (compras === 0).
 //   2. useEffect + fetch("/clientes.json") y la lista con map + key.
 //   3. Botones de distrito con onClick + useState + filter.
 //   4. Buscador por nombre con onChange, junto con los botones.
@@ -44,40 +44,33 @@ function Clientes() {
             <button type="button" className="filtro">Lince</button>
           </div>
           <b>8 clientes</b>
-          <table className="tabla">
-            <thead>
-              <tr>
-                <th>Nombre</th>
-                <th>DNI</th>
-                <th>Distrito</th>
-                <th className="num">Compras</th>
-                <th>Estado</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td>Ana Torres</td>
-                <td>45678912</td>
-                <td>Surco</td>
-                <td className="num">S/ 130.00</td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>Luis Ramos</td>
-                <td>41234567</td>
-                <td>Lince</td>
-                <td className="num">S/ 60.00</td>
-                <td></td>
-              </tr>
-              <tr>
-                <td>Rosa Medina</td>
-                <td>40112233</td>
-                <td>Miraflores</td>
-                <td className="num">S/ 210.00</td>
-                <td></td>
-              </tr>
-            </tbody>
-          </table>
+          <div className="grilla">
+            <div className="producto">
+              <span className="foto">🙋</span>
+              <b>Ana Torres</b>
+              <small>Surco · 45678912</small>
+              <span className="precio">S/ 130.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🙋</span>
+              <b>Luis Ramos</b>
+              <small>Lince · 41234567</small>
+              <span className="precio">S/ 60.00</span>
+            </div>
+            <div className="producto">
+              <span className="foto">🙋</span>
+              <b>Rosa Medina</b>
+              <small>Miraflores · 40112233</small>
+              <span className="precio">S/ 210.00</span>
+            </div>
+            <div className="producto">
+              <span className="estrella">Nuevo</span>
+              <span className="foto">🙋</span>
+              <b>Jorge Paz</b>
+              <small>Surco · 47895612</small>
+              <span className="precio">S/ 0.00</span>
+            </div>
+          </div>
         </div>
         <div className="tarjeta form">
           <h3>Nuevo cliente</h3>
